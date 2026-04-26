@@ -8,6 +8,9 @@ This project is a **Deep Learning-based Rice Grain Classification System** that 
 The backend is built using **Flask** and provides an API to upload rice grain images and receive predictions.
 
 ---
+## Dataset 
+
+https://www.kaggle.com/datasets/muratkokludataset/rice-image-dataset
 
 ## Features
 
