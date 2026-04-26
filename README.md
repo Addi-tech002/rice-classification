@@ -148,6 +148,133 @@ POST /predict
 * User authentication & history tracking
 
 ---
+#  Rice Grain Classification System (Frontend)
+
+##  Overview
+
+This is the **frontend interface** for the Rice Grain Classification System.
+It allows users to upload rice grain images and get predictions from the backend model in real time.
+
+Built using **React (Vite)**, the UI is simple, fast, and user-friendly.
+
+---
+
+##  Features
+
+* Upload rice grain images 📷
+* Get instant predictions ⚡
+* Displays:
+
+  * Predicted rice type
+  * Confidence score
+* Clean and responsive UI
+* Connects to Flask backend API
+
+---
+
+## Tech Stack
+
+* React (Vite)
+* JavaScript (ES6+)
+* HTML5 & CSS3
+* Fetch API / Axios
+
+---
+##  Project Structure
+
+```id="u7r9k2"
+rice-app/
+│
+├── public/
+├── src/
+│   ├── App.jsx
+│   ├── main.jsx
+│   ├── App.css
+│   └── index.css
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+---
+
+##  How to Run
+
+### 1️⃣ Navigate to project
+
+```id="z3s91c"
+cd rice-app
+```
+
+### 2️⃣ Install dependencies
+
+```id="o2v4p8"
+npm install
+```
+
+### 3️⃣ Start development server
+
+```id="k1x9lm"
+npm run dev
+```
+
+App will run at:
+
+```id="r8c0y5"
+http://localhost:5173
+```
+
+---
+
+## Backend Connection
+
+Make sure backend is running at:
+
+```id="d9p2h1"
+http://127.0.0.1:5000
+```
+
+### Example API call:
+
+```id="v6t8qw"
+POST /predict
+```
+
+If needed, update API URL inside your frontend code:
+
+```id="c4n7ab"
+http://127.0.0.1:5000/predict
+```
+
+---
+
+## How It Works
+
+1. User uploads an image
+2. Image is sent to backend API
+3. Backend processes using ML model
+4. Prediction + confidence returned
+5. UI displays result
+
+---
+
+## ⚠️ Note
+
+* Backend must be running before using frontend
+* Dataset is not required here
+* Ensure CORS is enabled in backend
+
+---
+
+## Future Improvements
+
+* Drag & drop upload
+* Live camera detection 📷
+* Better UI (animations, loaders)
+* Deployment (Vercel)
+
+---
 
 ## Author
 
