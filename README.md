@@ -32,7 +32,7 @@ https://www.kaggle.com/datasets/muratkokludataset/rice-image-dataset
 
 * Model: MobileNetV2 (Transfer Learning)
 * Input Size: 96 × 96
-* Training Data: Rice Image Dataset (not included)
+* Training Data: Rice Image Dataset 
 * Classes: 5
 * Loss Function: Categorical Crossentropy (with label smoothing)
 * Optimizer: Adam
